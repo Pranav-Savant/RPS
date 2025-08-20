@@ -1,0 +1,134 @@
+#case1,
+#case2,
+#results {
+    display: none;
+}
+
+body {
+    background-color: black;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+#Intro {
+    display: block;
+}
+
+#game-name{
+    margin-bottom:35vh;
+    margin-top: 5vh;
+    font-size: 45px;
+}
+#vsAIbutton,
+#twoplayerbutton {
+    height: 80px;
+    width: 200px;
+    margin: 0 50px;
+    border-radius: 40px;
+    border: 0px;
+    cursor: pointer;
+    background-color: orange;
+    font-size: 20px;
+}
+
+#player-section,
+#ai-section,
+#player1-section,
+#player2-section {
+    flex: 1;
+    border: 2px solid white;
+    height: 99vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#score1,
+#score2,
+#p1score,
+#p2score {
+    flex: 1;
+}
+
+#display1,
+#display2,
+#p1display,
+#p2display {
+    flex: 2;
+    font-size: 100px;
+}
+
+#options,
+#p1options,
+#p2options {
+    flex: 1;
+    display: flex;
+    align-items: end;
+    padding-bottom: 30px;
+}
+
+.options-button,
+.p1options-button,
+.p2options-button{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    margin: 30px;
+    border: 0px;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+#scores {
+    font-size: 45px;
+}
+
+#results {
+    flex-direction: column;
+    position: fixed;
+    top: 180px;
+    left: 35vw;
+    background-color: rgba(255, 165, 0, 0.9);
+    backdrop-filter: blur(5px);
+    border-radius: 20px;
+    padding-bottom: 20px;
+    height: 200px;
+    width: 400px;
+    align-items: center;
+}
+
+#winner {
+    flex: 2;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 40px;
+}
+
+#restart {
+    flex: 1;
+    width: 100px;
+    border-radius: 100px;
+    font-size: 20px;
+    border: 0;
+    cursor: pointer;
+}
+
+#back1,
+#back2 {
+    display: flex;
+    justify-content: flex-start;
+    width: 80px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#rock-img,#paper-img,#scissor-img{
+    height:250px;
+    width: 250px;
+    border-radius: 50%;
+}

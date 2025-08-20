@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div id="Intro">
+        <div id="game-name">Rock,Paper,Scissors</div>
+        <button id="vsAIbutton">AI</button>
+        <button id="twoplayerbutton">2 Players</button>
+    </div>
+    <div id="case1">
+        <div id="back1">Back</div>
+        <div id="player-section">
+            <div id="scores">Score:<span id="score1"></span></div>
+            <div id="display1"></div>
+            <div id="options">
+                <button class="options-button" id="rock">Rock</button>
+                <button class="options-button" id="paper">Paper</button>
+                <button class="options-button" id="scissors">Scissors</button>
+            </div>
+        </div>
+        <div id="ai-section">
+            <div id="scores">Score:<span id="score2"></span></div>
+            <div id="display2"></div>
+            <div id="options">
+
+            </div>
+        </div>
+    </div>
+    <div id="case2">
+        <div id="back2">Back</div>
+        <div id="player1-section">
+            <div id="scores">Score:<span id="p1score"></span></div>
+            <div id="p1display"></div>
+            <div id="p1options">
+                <button class="p1options-button" id="rock1">Rock</button>
+                <button class="p1options-button" id="paper1">Paper</button>
+                <button class="p1options-button" id="scissors1">Scissors</button>
+            </div>
+        </div>
+        <div id="player2-section">
+            <div id="scores">Score:<span id="p2score"></span></div>
+            <div id="p2display"></div>
+            <div id="p2options">
+                <button class="p2options-button" id="rock2">Rock</button>
+                <button class="p2options-button" id="paper2">Paper</button>
+                <button class="p2options-button" id="scissors2">Scissors</button>
+            </div>
+        </div>
+    </div>
+    <div id="results">
+        <div id="winner"></div>
+        <button id="restart">Restart</button>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
